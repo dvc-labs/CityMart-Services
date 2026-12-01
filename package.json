@@ -21,8 +21,8 @@
     "discord.js": "14.27.0"
   },
   "devDependencies": {
-    "@types/node": "26.6.5",
-    "prettier": "3.9.10",
+    "@types/node": "26.6.11",
+    "prettier": "3.10.1",
     "tsx": "4.23.15",
     "typescript": "7.0.2"
   }
