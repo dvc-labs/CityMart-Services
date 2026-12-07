@@ -1,6 +1,6 @@
 {
   "name": "citymart-bot",
-  "version": "1.4.3",
+  "version": "1.4.4",
   "private": true,
   "description": "Discord bot for the CityMart Roblox community",
   "type": "module",
