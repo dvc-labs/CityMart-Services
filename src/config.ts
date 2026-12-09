@@ -1,4 +1,4 @@
-export const VERSION = '1.4.3';
+export const VERSION = '1.4.4';
 const isSnowflake = (value: string) => /^[1-9]\d{16,19}$/.test(value);
 
 export function readConfig(env: NodeJS.ProcessEnv = process.env) {
