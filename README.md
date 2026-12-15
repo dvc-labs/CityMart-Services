@@ -1,4 +1,5 @@
-# CityMart Services 1.4.3
+# CityMart Services
+**This repo has been archived and became read-only. Feel free to fork this repo and continue development for your personal projects, no support will be given.**
 
 CityMart Services is the Discord companion for the CityMart Roblox community. It uses TypeScript, Node.js and discord.js.
 
